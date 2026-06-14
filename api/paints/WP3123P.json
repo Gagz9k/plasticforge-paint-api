@@ -1,0 +1,42 @@
+{
+  "id": 103,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Pixie Pink",
+  "sku": "WP3123P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#d96aa4",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3123P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3123P_0.jpg?v=1750957905"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-pixie-pink-wp3123p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Lucius Lilac",
+      "code": null,
+      "hex": "#b598c9",
+      "delta": 16.3
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Squid Pink",
+      "code": "72.013",
+      "hex": "#c778a5",
+      "delta": 4.51
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Light Pink",
+      "code": "70.748",
+      "hex": "#e18da4",
+      "delta": 10.44
+    }
+  ]
+}

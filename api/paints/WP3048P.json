@@ -1,0 +1,42 @@
+{
+  "id": 202,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Amulet Aqua",
+  "sku": "WP3048P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#6bc1ae",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3048P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3048P_0.jpg?v=1750957903"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-amulet-aqua-wp3048p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Baharroth Blue",
+      "code": null,
+      "hex": "#54bdca",
+      "delta": 12.17
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Verdigris",
+      "code": "72.096",
+      "hex": "#86c7a9",
+      "delta": 5.49
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Medium Grey Blue",
+      "code": "70.772",
+      "hex": "#779d92",
+      "delta": 11.82
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": 222,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Autumn Sage",
+  "sku": "WP3064P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#77ac95",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3064P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3064P_0.jpg?v=1750957904"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-autumn-sage-wp3064p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Ionrach Skin",
+      "code": null,
+      "hex": "#97a384",
+      "delta": 11.14
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Verdigris",
+      "code": "72.096",
+      "hex": "#86c7a9",
+      "delta": 7.41
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Medium Grey Blue",
+      "code": "70.772",
+      "hex": "#779d92",
+      "delta": 6.41
+    }
+  ]
+}

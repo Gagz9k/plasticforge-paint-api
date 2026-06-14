@@ -1,0 +1,42 @@
+{
+  "id": 116,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Talisman Teal",
+  "sku": "WP3046P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#00a385",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3046P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3046P_0.jpg?v=1750957902"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-talisman-teal-wp3046p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Niblet Green",
+      "code": null,
+      "hex": "#378c35",
+      "delta": 17.03
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Foul Green",
+      "code": "72.025",
+      "hex": "#00a27d",
+      "delta": 2.16
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Medium Grey Blue",
+      "code": "70.772",
+      "hex": "#779d92",
+      "delta": 12.48
+    }
+  ]
+}

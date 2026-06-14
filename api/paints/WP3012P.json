@@ -1,0 +1,42 @@
+{
+  "id": 1,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Matt White",
+  "sku": "WP3012P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#ffffff",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3012P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3012P_0.jpg?v=1750957902"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-matt-white-wp3012p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Corax White",
+      "code": null,
+      "hex": "#ffffff",
+      "delta": 0.0
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Dead White",
+      "code": "72.001",
+      "hex": "#ffffff",
+      "delta": 0.0
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "White",
+      "code": "70.951",
+      "hex": "#ffffff",
+      "delta": 0.0
+    }
+  ]
+}

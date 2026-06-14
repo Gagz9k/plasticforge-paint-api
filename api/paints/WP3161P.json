@@ -1,0 +1,42 @@
+{
+  "id": 153,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Dorado Skin",
+  "sku": "WP3161P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#eec99e",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3161P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3161P_0.jpg?v=1750957906"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-dorado-skin-wp3161p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Eldar Flesh",
+      "code": null,
+      "hex": "#e8c07f",
+      "delta": 5.73
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Elfic Flesh",
+      "code": "72.098",
+      "hex": "#ead7b9",
+      "delta": 6.62
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Pale Sand",
+      "code": "70.837",
+      "hex": "#e3c28d",
+      "delta": 3.99
+    }
+  ]
+}

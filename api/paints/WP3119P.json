@@ -1,0 +1,42 @@
+{
+  "id": 80,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Blood Chalice",
+  "sku": "WP3119P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#d63d43",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3119P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3119P_0.jpg?v=1750957905"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-blood-chalice-wp3119p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Jokaero Orange",
+      "code": null,
+      "hex": "#ed3814",
+      "delta": 11.32
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Athena Skin",
+      "code": "72.107",
+      "hex": "#c85c52",
+      "delta": 6.08
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Faded Red",
+      "code": "70.747",
+      "hex": "#ba584f",
+      "delta": 6.5
+    }
+  ]
+}

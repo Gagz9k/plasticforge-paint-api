@@ -1,0 +1,42 @@
+{
+  "id": 160,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Sacred Scarlet",
+  "sku": "WP3106P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#ec563e",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3106P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3106P_0.jpg?v=1750957905"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-sacred-scarlet-wp3106p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Jokaero Orange",
+      "code": null,
+      "hex": "#ed3814",
+      "delta": 6.13
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Hot Orange",
+      "code": "72.009",
+      "hex": "#e23a20",
+      "delta": 6.27
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Amaranth Red",
+      "code": "70.829",
+      "hex": "#d04f30",
+      "delta": 6.41
+    }
+  ]
+}

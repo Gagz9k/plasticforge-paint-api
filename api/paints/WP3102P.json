@@ -1,0 +1,42 @@
+{
+  "id": 133,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Inner Light",
+  "sku": "WP3102P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#fdca52",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3102P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3102P_0.jpg?v=1750957905"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-inner-light-wp3102p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Averland Sunset",
+      "code": null,
+      "hex": "#fbb81c",
+      "delta": 5.54
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Moon yellow",
+      "code": "72.005",
+      "hex": "#eeb800",
+      "delta": 5.62
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Sand Yellow",
+      "code": "70.916",
+      "hex": "#eabf56",
+      "delta": 3.76
+    }
+  ]
+}

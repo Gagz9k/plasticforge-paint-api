@@ -1,0 +1,42 @@
+{
+  "id": 194,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Neptune Glow",
+  "sku": "WP3041P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#80cbd0",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3041P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3041P_0.jpg?v=1750957902"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-neptune-glow-wp3041p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Baharroth Blue",
+      "code": null,
+      "hex": "#54bdca",
+      "delta": 5.7
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Sunrise Blue",
+      "code": "72.118",
+      "hex": "#73c9ec",
+      "delta": 10.11
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Sky Blue",
+      "code": "70.961",
+      "hex": "#74b8cf",
+      "delta": 8.68
+    }
+  ]
+}

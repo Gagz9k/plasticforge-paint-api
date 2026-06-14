@@ -1,0 +1,42 @@
+{
+  "id": 8,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Skeleton Bone",
+  "sku": "WP3087P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#c6ba98",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3087P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3087P_0.jpg?v=1750957904"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-skeleton-bone-wp3087p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Terminatus Stone",
+      "code": null,
+      "hex": "#c8b79d",
+      "delta": 4.18
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Bone White",
+      "code": "72.034",
+      "hex": "#bea374",
+      "delta": 8.27
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Deck Tan",
+      "code": "70.986",
+      "hex": "#aba390",
+      "delta": 8.05
+    }
+  ]
+}

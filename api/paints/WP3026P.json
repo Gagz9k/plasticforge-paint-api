@@ -1,0 +1,42 @@
+{
+  "id": 119,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Regal Blue",
+  "sku": "WP3026P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#004984",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3026P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3026P_0.jpg?v=1750957902"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-regal-blue-wp3026p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Alaitoc Blue",
+      "code": null,
+      "hex": "#2f4f85",
+      "delta": 4.39
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Abyssal Turquoise",
+      "code": "72.120",
+      "hex": "#1b3e54",
+      "delta": 8.47
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Royal Blue",
+      "code": "70.809",
+      "hex": "#1a427d",
+      "delta": 3.76
+    }
+  ]
+}

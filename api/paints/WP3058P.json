@@ -1,0 +1,42 @@
+{
+  "id": 154,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Electric Lime",
+  "sku": "WP3058P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#bcd000",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3058P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3058P_0.jpg?v=1750957903"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-electric-lime-wp3058p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Hexos Palesun",
+      "code": null,
+      "hex": "#fff55a",
+      "delta": 11.46
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Bile Green",
+      "code": "72.122",
+      "hex": "#d5d900",
+      "delta": 4.57
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Yellow Green",
+      "code": "70.954",
+      "hex": "#dede26",
+      "delta": 5.89
+    }
+  ]
+}

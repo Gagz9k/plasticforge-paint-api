@@ -1,0 +1,42 @@
+{
+  "id": 62,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Pale Sand",
+  "sku": "WP3090P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#f1ecd7",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3090P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3090P_0.jpg?v=1750957904"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-pale-sand-wp3090p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Longbeard Grey",
+      "code": null,
+      "hex": "#dbdcc6",
+      "delta": 4.76
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Off White",
+      "code": "72.101",
+      "hex": "#fef4db",
+      "delta": 2.93
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Ivory",
+      "code": "70.918",
+      "hex": "#ebe2d1",
+      "delta": 3.42
+    }
+  ]
+}

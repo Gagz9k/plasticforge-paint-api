@@ -1,0 +1,42 @@
+{
+  "id": 30,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Daemonic Yellow",
+  "sku": "WP3093P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#fecb00",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3093P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3093P_0.jpg?v=1750957904"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-daemonic-yellow-wp3093p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Yriel Yellow",
+      "code": null,
+      "hex": "#ffd900",
+      "delta": 4.44
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Moon yellow",
+      "code": "72.005",
+      "hex": "#eeb800",
+      "delta": 4.84
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Deep Yellow",
+      "code": "70.915",
+      "hex": "#f1c701",
+      "delta": 2.53
+    }
+  ]
+}

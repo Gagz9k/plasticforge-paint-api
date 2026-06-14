@@ -1,0 +1,42 @@
+{
+  "id": 185,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Gothic Blue",
+  "sku": "WP3020P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#2a3971",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3020P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3020P_0.jpg?v=1750957902"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-gothic-blue-wp3020p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Macragge Blue",
+      "code": null,
+      "hex": "#0f3d7c",
+      "delta": 4.69
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Ultramarine Blue",
+      "code": "72.022",
+      "hex": "#373a67",
+      "delta": 4.06
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Dark Blue",
+      "code": "70.930",
+      "hex": "#273461",
+      "delta": 2.99
+    }
+  ]
+}

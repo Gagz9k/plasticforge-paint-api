@@ -1,0 +1,42 @@
+{
+  "id": 26,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Uniform Grey",
+  "sku": "WP3003P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#727880",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3003P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3003P_0.jpg?v=1750957902"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-uniform-grey-wp3003p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Dawnstone",
+      "code": null,
+      "hex": "#697068",
+      "delta": 10.02
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Sombre Grey",
+      "code": "72.048",
+      "hex": "#535d69",
+      "delta": 10.74
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Medium Sea Grey",
+      "code": "70.870",
+      "hex": "#7d7b7c",
+      "delta": 5.2
+    }
+  ]
+}

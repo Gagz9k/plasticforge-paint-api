@@ -1,0 +1,42 @@
+{
+  "id": 43,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Angel Green",
+  "sku": "WP3049P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#1f3e2b",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3049P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3049P_0.jpg?v=1750957903"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-angel-green-wp3049p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Waaagh! Flesh",
+      "code": null,
+      "hex": "#0b3b36",
+      "delta": 7.06
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Dark Green",
+      "code": "72.028",
+      "hex": "#1f3825",
+      "delta": 2.31
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Deep Green",
+      "code": "70.970",
+      "hex": "#1b4b31",
+      "delta": 5.21
+    }
+  ]
+}

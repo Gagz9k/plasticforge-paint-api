@@ -1,0 +1,42 @@
+{
+  "id": 205,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Alpha Blue",
+  "sku": "WP3022P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#687bb9",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3022P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3022P_0.jpg?v=1750957902"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-alpha-blue-wp3022p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Hoeth Blue",
+      "code": null,
+      "hex": "#4c78af",
+      "delta": 6.39
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Alien Purple",
+      "code": "72.076",
+      "hex": "#7161a8",
+      "delta": 11.13
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Azure",
+      "code": "70.902",
+      "hex": "#5b6b9e",
+      "delta": 6.89
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": 41,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Opal Skin",
+  "sku": "WP3149P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#fbd5c6",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3149P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3149P_0.jpg?v=1750957906"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-opal-skin-wp3149p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Wrack White",
+      "code": null,
+      "hex": "#d3d0cf",
+      "delta": 12.99
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Elfic Flesh",
+      "code": "72.098",
+      "hex": "#ead7b9",
+      "delta": 11.46
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Light Flesh",
+      "code": "70.928",
+      "hex": "#f3d4b8",
+      "delta": 6.84
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": 24,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Fiendish Yellow",
+  "sku": "WP3092P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#e49c0d",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3092P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3092P_0.jpg?v=1750957904"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-fiendish-yellow-wp3092p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Averland Sunset",
+      "code": null,
+      "hex": "#fbb81c",
+      "delta": 7.7
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Sun Yellow",
+      "code": "72.006",
+      "hex": "#f6a300",
+      "delta": 3.45
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Golden Yellow",
+      "code": "70.948",
+      "hex": "#f8a734",
+      "delta": 4.89
+    }
+  ]
+}

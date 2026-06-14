@@ -1,0 +1,42 @@
+{
+  "id": 86,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Olive Drab",
+  "sku": "WP3070P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#728451",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3070P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3070P_0.jpg?v=1750957903"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-olive-drab-wp3070p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Death Guard Green",
+      "code": null,
+      "hex": "#6d774d",
+      "delta": 5.23
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Scorpy Green",
+      "code": "72.032",
+      "hex": "#4f8436",
+      "delta": 8.34
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Bright Green",
+      "code": "70.758",
+      "hex": "#6f8348",
+      "delta": 1.95
+    }
+  ]
+}

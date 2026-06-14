@@ -1,0 +1,42 @@
+{
+  "id": 77,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Bony Spikes",
+  "sku": "WP3089P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#e9d9c1",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3089P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3089P_0.jpg?v=1750957904"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-bony-spikes-wp3089p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Wraithbone",
+      "code": null,
+      "hex": "#dbd1b2",
+      "delta": 4.89
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Elfic Flesh",
+      "code": "72.098",
+      "hex": "#ead7b9",
+      "delta": 2.03
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Ivory",
+      "code": "70.918",
+      "hex": "#ebe2d1",
+      "delta": 3.79
+    }
+  ]
+}

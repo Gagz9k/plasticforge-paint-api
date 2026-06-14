@@ -1,0 +1,42 @@
+{
+  "id": 129,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Amber Skin",
+  "sku": "WP3160P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#c6a482",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3160P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3160P_0.jpg?v=1750957906"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-amber-skin-wp3160p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Kislev Flesh",
+      "code": null,
+      "hex": "#d1a570",
+      "delta": 5.09
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Pale Flesh",
+      "code": "72.003",
+      "hex": "#caa47f",
+      "delta": 1.28
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Desert Tan",
+      "code": "70.765",
+      "hex": "#b5a188",
+      "delta": 5.23
+    }
+  ]
+}

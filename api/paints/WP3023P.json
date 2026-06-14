@@ -1,0 +1,42 @@
+{
+  "id": 207,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Baron Blue",
+  "sku": "WP3023P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#8497c9",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3023P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3023P_0.jpg?v=1750957902"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-baron-blue-wp3023p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Etherium Blue",
+      "code": null,
+      "hex": "#9eb5ce",
+      "delta": 10.7
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Steel Grey",
+      "code": "72.102",
+      "hex": "#7993a2",
+      "delta": 12.23
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Deep Sky Blue",
+      "code": "70.844",
+      "hex": "#4d95c5",
+      "delta": 12.04
+    }
+  ]
+}

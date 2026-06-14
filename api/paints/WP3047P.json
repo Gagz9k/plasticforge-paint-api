@@ -1,0 +1,42 @@
+{
+  "id": 219,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Aqua Alchemy",
+  "sku": "WP3047P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#2eb29a",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3047P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3047P_0.jpg?v=1750957903"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-aqua-alchemy-wp3047p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Baharroth Blue",
+      "code": null,
+      "hex": "#54bdca",
+      "delta": 14.77
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Foul Green",
+      "code": "72.025",
+      "hex": "#00a27d",
+      "delta": 6.8
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Medium Grey Blue",
+      "code": "70.772",
+      "hex": "#779d92",
+      "delta": 11.96
+    }
+  ]
+}

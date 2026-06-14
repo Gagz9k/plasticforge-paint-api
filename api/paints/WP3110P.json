@@ -1,0 +1,42 @@
+{
+  "id": 147,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Tree Ancient",
+  "sku": "WP3110P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#513930",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3110P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3110P_0.jpg?v=1750957905"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-tree-ancient-wp3110p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Catachan Flesh",
+      "code": null,
+      "hex": "#442b25",
+      "delta": 4.71
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Charred Brown",
+      "code": "72.045",
+      "hex": "#422a26",
+      "delta": 5.42
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Burnt Umber",
+      "code": "70.941",
+      "hex": "#513b2e",
+      "delta": 2.61
+    }
+  ]
+}

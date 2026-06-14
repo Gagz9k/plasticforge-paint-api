@@ -1,0 +1,42 @@
+{
+  "id": 142,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Magecast Magenta",
+  "sku": "WP3134P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#6f318a",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3134P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3134P_0.jpg?v=1750957905"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-magecast-magenta-wp3134p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Phoenician Purple",
+      "code": null,
+      "hex": "#440052",
+      "delta": 13.33
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Hexed Lichen",
+      "code": "72.015",
+      "hex": "#4b2753",
+      "delta": 11.65
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Blue Violet",
+      "code": "70.811",
+      "hex": "#58477e",
+      "delta": 9.27
+    }
+  ]
+}

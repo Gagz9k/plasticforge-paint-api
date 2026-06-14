@@ -1,0 +1,42 @@
+{
+  "id": 221,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Patagon Pine",
+  "sku": "WP3063P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#63927d",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3063P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3063P_0.jpg?v=1750957904"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-patagon-pine-wp3063p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Nurgling Green",
+      "code": null,
+      "hex": "#7e975e",
+      "delta": 12.51
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Foul Green",
+      "code": "72.025",
+      "hex": "#00a27d",
+      "delta": 10.13
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Medium Grey Blue",
+      "code": "70.772",
+      "hex": "#779d92",
+      "delta": 6.25
+    }
+  ]
+}

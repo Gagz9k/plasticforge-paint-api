@@ -1,0 +1,42 @@
+{
+  "id": 71,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Dusty Skull",
+  "sku": "WP3085P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#91846e",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3085P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3085P_0.jpg?v=1750957904"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-dusty-skull-wp3085p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Baneblade Brown",
+      "code": null,
+      "hex": "#8f7c68",
+      "delta": 4.28
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Stonewall Grey",
+      "code": "72.049",
+      "hex": "#9c9384",
+      "delta": 5.86
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Stone Grey",
+      "code": "70.884",
+      "hex": "#8c7c63",
+      "delta": 3.22
+    }
+  ]
+}

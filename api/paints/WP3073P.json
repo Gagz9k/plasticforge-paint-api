@@ -1,0 +1,42 @@
+{
+  "id": 94,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Brigandine Brown",
+  "sku": "WP3073P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#2c241f",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3073P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3073P_0.jpg?v=1750957904"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-brigandine-brown-wp3073p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Dryad Bark",
+      "code": null,
+      "hex": "#2b2a24",
+      "delta": 5.34
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Charcoal",
+      "code": "72.155",
+      "hex": "#363638",
+      "delta": 8.12
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Black Grey",
+      "code": "70.862",
+      "hex": "#2f2822",
+      "delta": 1.6
+    }
+  ]
+}

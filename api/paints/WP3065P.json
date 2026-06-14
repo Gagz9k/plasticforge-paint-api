@@ -1,0 +1,42 @@
+{
+  "id": 181,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Forest Faun",
+  "sku": "WP3065P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#a6c9aa",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3065P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3065P_0.jpg?v=1750957904"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-forest-faun-wp3065p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Orruk Flesh",
+      "code": null,
+      "hex": "#8cc276",
+      "delta": 11.04
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Verdigris",
+      "code": "72.096",
+      "hex": "#86c7a9",
+      "delta": 6.28
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Pale Grey Blue",
+      "code": "70.907",
+      "hex": "#a7b6b3",
+      "delta": 12.6
+    }
+  ]
+}

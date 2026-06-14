@@ -1,0 +1,42 @@
+{
+  "id": 210,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Medieval Forest",
+  "sku": "WP3062P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#447a6a",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3062P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3062P_0.jpg?v=1750957904"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-medieval-forest-wp3062p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Dawnstone",
+      "code": null,
+      "hex": "#697068",
+      "delta": 13.97
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Aquamarine",
+      "code": "72.119",
+      "hex": "#007c74",
+      "delta": 6.48
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Light Emerald",
+      "code": "70.755",
+      "hex": "#027b74",
+      "delta": 6.61
+    }
+  ]
+}

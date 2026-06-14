@@ -1,0 +1,42 @@
+{
+  "id": 195,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Enchanted Pink",
+  "sku": "WP3137P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#b866a4",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3137P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3137P_0.jpg?v=1750957906"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-enchanted-pink-wp3137p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Lucius Lilac",
+      "code": null,
+      "hex": "#b598c9",
+      "delta": 15.08
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Squid Pink",
+      "code": "72.013",
+      "hex": "#c778a5",
+      "delta": 6.63
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Pink",
+      "code": "70.958",
+      "hex": "#b04f7c",
+      "delta": 9.73
+    }
+  ]
+}

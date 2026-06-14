@@ -1,0 +1,42 @@
+{
+  "id": 128,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Emerald Forest",
+  "sku": "WP3055P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#55ae2f",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3055P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3055P_0.jpg?v=1750957904"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-emerald-forest-wp3055p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Orruk Flesh",
+      "code": null,
+      "hex": "#8cc276",
+      "delta": 10.61
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Scorpy Green",
+      "code": "72.032",
+      "hex": "#4f8436",
+      "delta": 14.15
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Lime Green",
+      "code": "70.827",
+      "hex": "#7f9435",
+      "delta": 11.64
+    }
+  ]
+}

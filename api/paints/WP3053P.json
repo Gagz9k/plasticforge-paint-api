@@ -1,0 +1,42 @@
+{
+  "id": 54,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Wild Green",
+  "sku": "WP3053P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#3bab40",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3053P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3053P_0.jpg?v=1750957903"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-wild-green-wp3053p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Niblet Green",
+      "code": null,
+      "hex": "#378c35",
+      "delta": 10.03
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Scorpy Green",
+      "code": "72.032",
+      "hex": "#4f8436",
+      "delta": 13.02
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Lime Green",
+      "code": "70.827",
+      "hex": "#7f9435",
+      "delta": 13.52
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": 34,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic Effects",
+  "name": "Oil Stains",
+  "sku": "WP3169P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "5.13",
+  "currency": "USD",
+  "available": true,
+  "hex": null,
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3169P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3169P_0.jpg?v=1750957906"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-effects-oil-stains-wp3169p",
+  "equivalents": []
+}

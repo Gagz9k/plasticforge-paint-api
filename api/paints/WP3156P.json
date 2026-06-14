@@ -1,0 +1,42 @@
+{
+  "id": 191,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Leopard Stone Skin",
+  "sku": "WP3156P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#e9b9b3",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3156P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3156P_0.jpg?v=1750957906"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-leopard-stone-skin-wp3156p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Wrack White",
+      "code": null,
+      "hex": "#d3d0cf",
+      "delta": 15.5
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Warm Grey",
+      "code": "72.148",
+      "hex": "#b29e9d",
+      "delta": 12.37
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Basic Skin Tone",
+      "code": "70.815",
+      "hex": "#e9ac8d",
+      "delta": 9.8
+    }
+  ]
+}

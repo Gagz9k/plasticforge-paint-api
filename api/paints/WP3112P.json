@@ -1,0 +1,42 @@
+{
+  "id": 97,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Fur Brown",
+  "sku": "WP3112P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#7d4742",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3112P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3112P_0.jpg?v=1750957905"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-fur-brown-wp3112p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Bugman's Glow",
+      "code": null,
+      "hex": "#804c43",
+      "delta": 2.25
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Succubus Skin",
+      "code": "72.108",
+      "hex": "#933d46",
+      "delta": 7.03
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Cavalry Brown",
+      "code": "70.982",
+      "hex": "#84443a",
+      "delta": 3.23
+    }
+  ]
+}

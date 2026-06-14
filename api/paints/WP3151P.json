@@ -1,0 +1,42 @@
+{
+  "id": 196,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Carnelian Skin",
+  "sku": "WP3151P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#644244",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3151P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3151P_0.jpg?v=1750957906"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-carnelian-skin-wp3151p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Thondia Brown",
+      "code": null,
+      "hex": "#54302a",
+      "delta": 7.21
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Dark Fleshtone",
+      "code": "72.044",
+      "hex": "#5f3527",
+      "delta": 9.01
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Hull Red",
+      "code": "70.985",
+      "hex": "#5c383a",
+      "delta": 3.22
+    }
+  ]
+}

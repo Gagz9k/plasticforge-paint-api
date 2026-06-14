@@ -1,0 +1,20 @@
+{
+  "id": 11,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic Effects",
+  "name": "Lens Flare Glow",
+  "sku": "WP3178P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "5.13",
+  "currency": "USD",
+  "available": true,
+  "hex": null,
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3178P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3178P_0.jpg?v=1750957906"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-effects-lens-flare-glow-wp3178p",
+  "equivalents": []
+}

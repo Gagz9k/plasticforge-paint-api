@@ -1,0 +1,42 @@
+{
+  "id": 170,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Augur Blue",
+  "sku": "WP3024P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#b5c3e2",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3024P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3024P_0.jpg?v=1750957902"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-augur-blue-wp3024p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Etherium Blue",
+      "code": null,
+      "hex": "#9eb5ce",
+      "delta": 6.37
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Glacier Blue",
+      "code": "72.095",
+      "hex": "#cdd9f1",
+      "delta": 5.8
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Sky Grey",
+      "code": "70.989",
+      "hex": "#aaabad",
+      "delta": 13.04
+    }
+  ]
+}

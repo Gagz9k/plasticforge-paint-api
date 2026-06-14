@@ -1,0 +1,42 @@
+{
+  "id": 85,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Bootstrap Brown",
+  "sku": "WP3074P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#4b322c",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3074P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3074P_0.jpg?v=1750957904"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-bootstrap-brown-wp3074p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Catachan Flesh",
+      "code": null,
+      "hex": "#442b25",
+      "delta": 2.23
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Charred Brown",
+      "code": "72.045",
+      "hex": "#422a26",
+      "delta": 2.77
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Dark Rust",
+      "code": "70.771",
+      "hex": "#3b2625",
+      "delta": 4.95
+    }
+  ]
+}

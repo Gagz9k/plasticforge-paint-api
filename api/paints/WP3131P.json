@@ -1,0 +1,42 @@
+{
+  "id": 166,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Violet Coven",
+  "sku": "WP3131P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#b19cc7",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3131P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3131P_0.jpg?v=1750957905"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-violet-coven-wp3131p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Lucius Lilac",
+      "code": null,
+      "hex": "#b598c9",
+      "delta": 2.32
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Lustful Purple",
+      "code": "72.114",
+      "hex": "#b78bbc",
+      "delta": 6.46
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Light Violet",
+      "code": "70.750",
+      "hex": "#a893bc",
+      "delta": 2.85
+    }
+  ]
+}

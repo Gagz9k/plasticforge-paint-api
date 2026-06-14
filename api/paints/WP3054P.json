@@ -1,0 +1,42 @@
+{
+  "id": 148,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Ferocious Green",
+  "sku": "WP3054P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#75bc68",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3054P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3054P_0.jpg?v=1750957904"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-ferocious-green-wp3054p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Orruk Flesh",
+      "code": null,
+      "hex": "#8cc276",
+      "delta": 3.56
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Ghost Green",
+      "code": "72.121",
+      "hex": "#83c192",
+      "delta": 8.03
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Lime Green",
+      "code": "70.827",
+      "hex": "#7f9435",
+      "delta": 14.43
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": 88,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Terrestrial Titan",
+  "sku": "WP3127P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#363146",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3127P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3127P_0.jpg?v=1750957905"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-terrestrial-titan-wp3127p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Naggaroth Night",
+      "code": null,
+      "hex": "#3b2b50",
+      "delta": 6.96
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Royal Purple",
+      "code": "72.016",
+      "hex": "#2f2337",
+      "delta": 5.13
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Oxford Blue",
+      "code": "70.807",
+      "hex": "#3e3a53",
+      "delta": 3.31
+    }
+  ]
+}

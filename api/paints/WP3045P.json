@@ -1,0 +1,42 @@
+{
+  "id": 206,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Pharaoh Guard",
+  "sku": "WP3045P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#00755c",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3045P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3045P_0.jpg?v=1750957903"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-pharaoh-guard-wp3045p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Niblet Green",
+      "code": null,
+      "hex": "#378c35",
+      "delta": 16.69
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Jade Green",
+      "code": "72.026",
+      "hex": "#007155",
+      "delta": 1.86
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Emerald",
+      "code": "70.838",
+      "hex": "#006249",
+      "delta": 6.46
+    }
+  ]
+}

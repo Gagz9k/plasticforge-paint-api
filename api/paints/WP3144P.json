@@ -1,0 +1,42 @@
+{
+  "id": 215,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Wilted Rose",
+  "sku": "WP3144P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#eec8d9",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3144P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3144P_0.jpg?v=1750957905"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-wilted-rose-wp3144p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Wrack White",
+      "code": null,
+      "hex": "#d3d0cf",
+      "delta": 14.84
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Warm Grey",
+      "code": "72.148",
+      "hex": "#b29e9d",
+      "delta": 15.53
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Silver Grey",
+      "code": "70.883",
+      "hex": "#d8cdc7",
+      "delta": 14.11
+    }
+  ]
+}

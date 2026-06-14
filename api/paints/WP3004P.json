@@ -1,0 +1,42 @@
+{
+  "id": 29,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Ash Grey",
+  "sku": "WP3004P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#8e9293",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3004P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3004P_0.jpg?v=1750957902"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-ash-grey-wp3004p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Administratum Grey",
+      "code": null,
+      "hex": "#989c94",
+      "delta": 5.72
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Steel Grey",
+      "code": "72.102",
+      "hex": "#7993a2",
+      "delta": 8.81
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Light Grey",
+      "code": "70.990",
+      "hex": "#919294",
+      "delta": 1.86
+    }
+  ]
+}

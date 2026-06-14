@@ -1,0 +1,42 @@
+{
+  "id": 174,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Shieldwall Blue",
+  "sku": "WP3035P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#009ec7",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3035P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3035P_0.jpg?v=1750957903"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-shieldwall-blue-wp3035p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Imrik Blue",
+      "code": null,
+      "hex": "#208abf",
+      "delta": 8.24
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Electric Blue",
+      "code": "72.023",
+      "hex": "#4399b2",
+      "delta": 4.55
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Deep Sky Blue",
+      "code": "70.844",
+      "hex": "#4d95c5",
+      "delta": 7.17
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": 91,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Glowing Inferno",
+  "sku": "WP3101P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#f59828",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3101P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3101P_0.jpg?v=1750957904"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-glowing-inferno-wp3101p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Kislev Flesh",
+      "code": null,
+      "hex": "#d1a570",
+      "delta": 11.68
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Sunset Orange",
+      "code": "72.110",
+      "hex": "#f4973a",
+      "delta": 2.55
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Sunny Skin Tone",
+      "code": "70.845",
+      "hex": "#ed9646",
+      "delta": 4.32
+    }
+  ]
+}

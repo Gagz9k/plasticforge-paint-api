@@ -1,0 +1,1560 @@
+{
+  "generated_at": "2026-06-14T16:39:09.814732+00:00",
+  "count": 222,
+  "paints": [
+    {
+      "sku": "WP3032P",
+      "name": "Abyssal Blue",
+      "range": "Warpaints Fanatic",
+      "hex": "#004e6a",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3032P.json"
+    },
+    {
+      "sku": "WP3036P",
+      "name": "Aegis Aqua",
+      "range": "Warpaints Fanatic",
+      "hex": "#40afd0",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3036P.json"
+    },
+    {
+      "sku": "WP3060P",
+      "name": "Afterglow",
+      "range": "Warpaints Fanatic",
+      "hex": "#e7e988",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3060P.json"
+    },
+    {
+      "sku": "WP3146P",
+      "name": "Agate Skin",
+      "range": "Warpaints Fanatic",
+      "hex": "#d88779",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3146P.json"
+    },
+    {
+      "sku": "WP3128P",
+      "name": "Alien Purple",
+      "range": "Warpaints Fanatic",
+      "hex": "#5e4796",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3128P.json"
+    },
+    {
+      "sku": "WP3022P",
+      "name": "Alpha Blue",
+      "range": "Warpaints Fanatic",
+      "hex": "#687bb9",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3022P.json"
+    },
+    {
+      "sku": "WP3160P",
+      "name": "Amber Skin",
+      "range": "Warpaints Fanatic",
+      "hex": "#c6a482",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3160P.json"
+    },
+    {
+      "sku": "WP3048P",
+      "name": "Amulet Aqua",
+      "range": "Warpaints Fanatic",
+      "hex": "#6bc1ae",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3048P.json"
+    },
+    {
+      "sku": "WP3088P",
+      "name": "Ancient Stone",
+      "range": "Warpaints Fanatic",
+      "hex": "#d4caa8",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3088P.json"
+    },
+    {
+      "sku": "WP3049P",
+      "name": "Angel Green",
+      "range": "Warpaints Fanatic",
+      "hex": "#1f3e2b",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3049P.json"
+    },
+    {
+      "sku": "WP3104P",
+      "name": "Angelic Red",
+      "range": "Warpaints Fanatic",
+      "hex": "#d2212b",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3104P.json"
+    },
+    {
+      "sku": "WP3047P",
+      "name": "Aqua Alchemy",
+      "range": "Warpaints Fanatic",
+      "hex": "#2eb29a",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3047P.json"
+    },
+    {
+      "sku": "WP3040P",
+      "name": "Aquamarine",
+      "range": "Warpaints Fanatic",
+      "hex": "#5cc0c7",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3040P.json"
+    },
+    {
+      "sku": "WP3029P",
+      "name": "Arctic Gem",
+      "range": "Warpaints Fanatic",
+      "hex": "#0090cd",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3029P.json"
+    },
+    {
+      "sku": "WP3068P",
+      "name": "Army Green",
+      "range": "Warpaints Fanatic",
+      "hex": "#4d5f37",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3068P.json"
+    },
+    {
+      "sku": "WP3004P",
+      "name": "Ash Grey",
+      "range": "Warpaints Fanatic",
+      "hex": "#8e9293",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3004P.json"
+    },
+    {
+      "sku": "WP3024P",
+      "name": "Augur Blue",
+      "range": "Warpaints Fanatic",
+      "hex": "#b5c3e2",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3024P.json"
+    },
+    {
+      "sku": "WP3064P",
+      "name": "Autumn Sage",
+      "range": "Warpaints Fanatic",
+      "hex": "#77ac95",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3064P.json"
+    },
+    {
+      "sku": "WP3147P",
+      "name": "Barbarian Flesh",
+      "range": "Warpaints Fanatic",
+      "hex": "#f49a7d",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3147P.json"
+    },
+    {
+      "sku": "WP3023P",
+      "name": "Baron Blue",
+      "range": "Warpaints Fanatic",
+      "hex": "#8497c9",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3023P.json"
+    },
+    {
+      "sku": "WP3084P",
+      "name": "Barren Dune",
+      "range": "Warpaints Fanatic",
+      "hex": "#ddbc6b",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3084P.json"
+    },
+    {
+      "sku": "WP3115P",
+      "name": "Basilisk Red",
+      "range": "Warpaints Fanatic",
+      "hex": "#702735",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3115P.json"
+    },
+    {
+      "sku": "WP3119P",
+      "name": "Blood Chalice",
+      "range": "Warpaints Fanatic",
+      "hex": "#d63d43",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3119P.json"
+    },
+    {
+      "sku": "WP3210P",
+      "name": "Blue Tone",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3210P.json"
+    },
+    {
+      "sku": "WP3089P",
+      "name": "Bony Spikes",
+      "range": "Warpaints Fanatic",
+      "hex": "#e9d9c1",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3089P.json"
+    },
+    {
+      "sku": "WP3074P",
+      "name": "Bootstrap Brown",
+      "range": "Warpaints Fanatic",
+      "hex": "#4b322c",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3074P.json"
+    },
+    {
+      "sku": "WP3011P",
+      "name": "Brainmatter Beige",
+      "range": "Warpaints Fanatic",
+      "hex": "#e4e2d7",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3011P.json"
+    },
+    {
+      "sku": "WP3006P",
+      "name": "Brigade Grey",
+      "range": "Warpaints Fanatic",
+      "hex": "#d7d8d9",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3006P.json"
+    },
+    {
+      "sku": "WP3073P",
+      "name": "Brigandine Brown",
+      "range": "Warpaints Fanatic",
+      "hex": "#2c241f",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3073P.json"
+    },
+    {
+      "sku": "WP3189P",
+      "name": "Bright Gold",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3189P.json"
+    },
+    {
+      "sku": "WP3030P",
+      "name": "Bright Sapphire",
+      "range": "Warpaints Fanatic",
+      "hex": "#94cfef",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3030P.json"
+    },
+    {
+      "sku": "WP3175P",
+      "name": "Brush-On Primer",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3175P.json"
+    },
+    {
+      "sku": "WP3114P",
+      "name": "Buffed Hide",
+      "range": "Warpaints Fanatic",
+      "hex": "#b67866",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3114P.json"
+    },
+    {
+      "sku": "WP3098P",
+      "name": "Burning Ore",
+      "range": "Warpaints Fanatic",
+      "hex": "#ec5717",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3098P.json"
+    },
+    {
+      "sku": "WP3083P",
+      "name": "Burnt Turf",
+      "range": "Warpaints Fanatic",
+      "hex": "#c19c4f",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3083P.json"
+    },
+    {
+      "sku": "WP3069P",
+      "name": "Camouflage Green",
+      "range": "Warpaints Fanatic",
+      "hex": "#627147",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3069P.json"
+    },
+    {
+      "sku": "WP3151P",
+      "name": "Carnelian Skin",
+      "range": "Warpaints Fanatic",
+      "hex": "#644244",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3151P.json"
+    },
+    {
+      "sku": "WP3194P",
+      "name": "Cobalt Metal",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3194P.json"
+    },
+    {
+      "sku": "WP3077P",
+      "name": "Command Khaki",
+      "range": "Warpaints Fanatic",
+      "hex": "#b99788",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3077P.json"
+    },
+    {
+      "sku": "WP3005P",
+      "name": "Company Grey",
+      "range": "Warpaints Fanatic",
+      "hex": "#c5c6c8",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3005P.json"
+    },
+    {
+      "sku": "WP3028P",
+      "name": "Crystal Blue",
+      "range": "Warpaints Fanatic",
+      "hex": "#006bb3",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3028P.json"
+    },
+    {
+      "sku": "WP3129P",
+      "name": "Cultist Purple",
+      "range": "Warpaints Fanatic",
+      "hex": "#6b59a0",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3129P.json"
+    },
+    {
+      "sku": "WP3093P",
+      "name": "Daemonic Yellow",
+      "range": "Warpaints Fanatic",
+      "hex": "#fecb00",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3093P.json"
+    },
+    {
+      "sku": "WP3211P",
+      "name": "Dark Blue Tone",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3211P.json"
+    },
+    {
+      "sku": "WP3196P",
+      "name": "Dark Emerald",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3196P.json"
+    },
+    {
+      "sku": "WP3205P",
+      "name": "Dark Red Tone",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3205P.json"
+    },
+    {
+      "sku": "WP3166P",
+      "name": "Dark Rust",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3166P.json"
+    },
+    {
+      "sku": "WP3215P",
+      "name": "Dark Skin Shade",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3215P.json"
+    },
+    {
+      "sku": "WP3199P",
+      "name": "Dark Tone",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3199P.json"
+    },
+    {
+      "sku": "WP3177P",
+      "name": "Data System Glow",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3177P.json"
+    },
+    {
+      "sku": "WP3195P",
+      "name": "Death Metal",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3195P.json"
+    },
+    {
+      "sku": "WP3037P",
+      "name": "Deep Azure",
+      "range": "Warpaints Fanatic",
+      "hex": "#006978",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3037P.json"
+    },
+    {
+      "sku": "WP3002P",
+      "name": "Deep Grey",
+      "range": "Warpaints Fanatic",
+      "hex": "#535663",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3002P.json"
+    },
+    {
+      "sku": "WP3031P",
+      "name": "Deep Ocean Blue",
+      "range": "Warpaints Fanatic",
+      "hex": "#213241",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3031P.json"
+    },
+    {
+      "sku": "WP3091P",
+      "name": "Demigod Flames",
+      "range": "Warpaints Fanatic",
+      "hex": "#d27832",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3091P.json"
+    },
+    {
+      "sku": "WP3081P",
+      "name": "Desert Yellow",
+      "range": "Warpaints Fanatic",
+      "hex": "#88743f",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3081P.json"
+    },
+    {
+      "sku": "WP3133P",
+      "name": "Diabolic Plum",
+      "range": "Warpaints Fanatic",
+      "hex": "#56276a",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3133P.json"
+    },
+    {
+      "sku": "WP3163P",
+      "name": "Disgusting Slime",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3163P.json"
+    },
+    {
+      "sku": "WP3138P",
+      "name": "Diviner Light",
+      "range": "Warpaints Fanatic",
+      "hex": "#d8a2c7",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3138P.json"
+    },
+    {
+      "sku": "WP3126P",
+      "name": "Doomfire Drab",
+      "range": "Warpaints Fanatic",
+      "hex": "#fadbe9",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3126P.json"
+    },
+    {
+      "sku": "WP3161P",
+      "name": "Dorado Skin",
+      "range": "Warpaints Fanatic",
+      "hex": "#eec99e",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3161P.json"
+    },
+    {
+      "sku": "WP3117P",
+      "name": "Dragon Red",
+      "range": "Warpaints Fanatic",
+      "hex": "#be2030",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3117P.json"
+    },
+    {
+      "sku": "WP3164P",
+      "name": "Dry Blood",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3164P.json"
+    },
+    {
+      "sku": "WP3111P",
+      "name": "Dryad Brown",
+      "range": "Warpaints Fanatic",
+      "hex": "#643b2e",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3111P.json"
+    },
+    {
+      "sku": "WP3085P",
+      "name": "Dusty Skull",
+      "range": "Warpaints Fanatic",
+      "hex": "#91846e",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3085P.json"
+    },
+    {
+      "sku": "WP3141P",
+      "name": "Elder Flower",
+      "range": "Warpaints Fanatic",
+      "hex": "#aa5577",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3141P.json"
+    },
+    {
+      "sku": "WP3058P",
+      "name": "Electric Lime",
+      "range": "Warpaints Fanatic",
+      "hex": "#bcd000",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3058P.json"
+    },
+    {
+      "sku": "WP3055P",
+      "name": "Emerald Forest",
+      "range": "Warpaints Fanatic",
+      "hex": "#55ae2f",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3055P.json"
+    },
+    {
+      "sku": "WP3137P",
+      "name": "Enchanted Pink",
+      "range": "Warpaints Fanatic",
+      "hex": "#b866a4",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3137P.json"
+    },
+    {
+      "sku": "WP3052P",
+      "name": "Eternal Hunt",
+      "range": "Warpaints Fanatic",
+      "hex": "#169239",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3052P.json"
+    },
+    {
+      "sku": "WP3061P",
+      "name": "Evergreen Fog",
+      "range": "Warpaints Fanatic",
+      "hex": "#3c655d",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3061P.json"
+    },
+    {
+      "sku": "WP3185P",
+      "name": "Evil Chrome",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3185P.json"
+    },
+    {
+      "sku": "WP3054P",
+      "name": "Ferocious Green",
+      "range": "Warpaints Fanatic",
+      "hex": "#75bc68",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3054P.json"
+    },
+    {
+      "sku": "WP3092P",
+      "name": "Fiendish Yellow",
+      "range": "Warpaints Fanatic",
+      "hex": "#e49c0d",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3092P.json"
+    },
+    {
+      "sku": "WP3143P",
+      "name": "Figgy Pink",
+      "range": "Warpaints Fanatic",
+      "hex": "#e5b3c8",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3143P.json"
+    },
+    {
+      "sku": "WP3100P",
+      "name": "Flickering Flame",
+      "range": "Warpaints Fanatic",
+      "hex": "#f28528",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3100P.json"
+    },
+    {
+      "sku": "WP3142P",
+      "name": "Forbidden Fruit",
+      "range": "Warpaints Fanatic",
+      "hex": "#d18ca7",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3142P.json"
+    },
+    {
+      "sku": "WP3065P",
+      "name": "Forest Faun",
+      "range": "Warpaints Fanatic",
+      "hex": "#a6c9aa",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3065P.json"
+    },
+    {
+      "sku": "WP3167P",
+      "name": "Fresh Rust",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3167P.json"
+    },
+    {
+      "sku": "WP3018P",
+      "name": "Frost Blue",
+      "range": "Warpaints Fanatic",
+      "hex": "#a4c1dd",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3018P.json"
+    },
+    {
+      "sku": "WP3112P",
+      "name": "Fur Brown",
+      "range": "Warpaints Fanatic",
+      "hex": "#7d4742",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3112P.json"
+    },
+    {
+      "sku": "WP3008P",
+      "name": "Gargoyle Grey",
+      "range": "Warpaints Fanatic",
+      "hex": "#b0ac9b",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3008P.json"
+    },
+    {
+      "sku": "WP3198P",
+      "name": "Gemstone Red",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3198P.json"
+    },
+    {
+      "sku": "WP3197P",
+      "name": "Glittering Green",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3197P.json"
+    },
+    {
+      "sku": "WP3173P",
+      "name": "Gloss Varnish",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3173P.json"
+    },
+    {
+      "sku": "WP3101P",
+      "name": "Glowing Inferno",
+      "range": "Warpaints Fanatic",
+      "hex": "#f59828",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3101P.json"
+    },
+    {
+      "sku": "WP3020P",
+      "name": "Gothic Blue",
+      "range": "Warpaints Fanatic",
+      "hex": "#2a3971",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3020P.json"
+    },
+    {
+      "sku": "WP3009P",
+      "name": "Great Hall Grey",
+      "range": "Warpaints Fanatic",
+      "hex": "#c4bdae",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3009P.json"
+    },
+    {
+      "sku": "WP3188P",
+      "name": "Greedy Gold",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3188P.json"
+    },
+    {
+      "sku": "WP3208P",
+      "name": "Green Tone",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3208P.json"
+    },
+    {
+      "sku": "WP3051P",
+      "name": "Greenskin",
+      "range": "Warpaints Fanatic",
+      "hex": "#056c2c",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3051P.json"
+    },
+    {
+      "sku": "WP3007P",
+      "name": "Grey Castle",
+      "range": "Warpaints Fanatic",
+      "hex": "#9a9a8f",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3007P.json"
+    },
+    {
+      "sku": "WP3072P",
+      "name": "Grotesque Green",
+      "range": "Warpaints Fanatic",
+      "hex": "#b8c79f",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3072P.json"
+    },
+    {
+      "sku": "WP3050P",
+      "name": "Guardian Green",
+      "range": "Warpaints Fanatic",
+      "hex": "#206043",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3050P.json"
+    },
+    {
+      "sku": "WP3193P",
+      "name": "Gun Metal",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3193P.json"
+    },
+    {
+      "sku": "WP3130P",
+      "name": "Hexed Violet",
+      "range": "Warpaints Fanatic",
+      "hex": "#9382b9",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3130P.json"
+    },
+    {
+      "sku": "WP3038P",
+      "name": "Hydra Turquoise",
+      "range": "Warpaints Fanatic",
+      "hex": "#008f94",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3038P.json"
+    },
+    {
+      "sku": "WP3096P",
+      "name": "Ice Yellow",
+      "range": "Warpaints Fanatic",
+      "hex": "#ffeead",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3096P.json"
+    },
+    {
+      "sku": "WP3025P",
+      "name": "Imperial Navy",
+      "range": "Warpaints Fanatic",
+      "hex": "#003460",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3025P.json"
+    },
+    {
+      "sku": "WP3122P",
+      "name": "Impish Rouge",
+      "range": "Warpaints Fanatic",
+      "hex": "#d84b95",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3122P.json"
+    },
+    {
+      "sku": "WP3102P",
+      "name": "Inner Light",
+      "range": "Warpaints Fanatic",
+      "hex": "#fdca52",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3102P.json"
+    },
+    {
+      "sku": "WP3154P",
+      "name": "Jasper Skin",
+      "range": "Warpaints Fanatic",
+      "hex": "#be7772",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3154P.json"
+    },
+    {
+      "sku": "WP3132P",
+      "name": "Kraken Lavender",
+      "range": "Warpaints Fanatic",
+      "hex": "#dccfe6",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3132P.json"
+    },
+    {
+      "sku": "WP3099P",
+      "name": "Lava Orange",
+      "range": "Warpaints Fanatic",
+      "hex": "#f07400",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3099P.json"
+    },
+    {
+      "sku": "WP3056P",
+      "name": "Leafy Green",
+      "range": "Warpaints Fanatic",
+      "hex": "#72b51b",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3056P.json"
+    },
+    {
+      "sku": "WP3075P",
+      "name": "Leather Brown",
+      "range": "Warpaints Fanatic",
+      "hex": "#694333",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3075P.json"
+    },
+    {
+      "sku": "WP3105P",
+      "name": "Legendary Red",
+      "range": "Warpaints Fanatic",
+      "hex": "#e93a2f",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3105P.json"
+    },
+    {
+      "sku": "WP3178P",
+      "name": "Lens Flare Glow",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3178P.json"
+    },
+    {
+      "sku": "WP3156P",
+      "name": "Leopard Stone Skin",
+      "range": "Warpaints Fanatic",
+      "hex": "#e9b9b3",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3156P.json"
+    },
+    {
+      "sku": "WP3202P",
+      "name": "Light Tone",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3202P.json"
+    },
+    {
+      "sku": "WP3134P",
+      "name": "Magecast Magenta",
+      "range": "Warpaints Fanatic",
+      "hex": "#6f318a",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3134P.json"
+    },
+    {
+      "sku": "WP3213P",
+      "name": "Magenta Tone",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3213P.json"
+    },
+    {
+      "sku": "WP3042P",
+      "name": "Marine Mist",
+      "range": "Warpaints Fanatic",
+      "hex": "#9dd5d2",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3042P.json"
+    },
+    {
+      "sku": "WP3001P",
+      "name": "Matt Black",
+      "range": "Warpaints Fanatic",
+      "hex": "#000000",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3001P.json"
+    },
+    {
+      "sku": "WP3174P",
+      "name": "Matt Varnish",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3174P.json"
+    },
+    {
+      "sku": "WP3012P",
+      "name": "Matt White",
+      "range": "Warpaints Fanatic",
+      "hex": "#ffffff",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3012P.json"
+    },
+    {
+      "sku": "WP3062P",
+      "name": "Medieval Forest",
+      "range": "Warpaints Fanatic",
+      "hex": "#447a6a",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3062P.json"
+    },
+    {
+      "sku": "WP8067P",
+      "name": "Mega Set",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP8067P.json"
+    },
+    {
+      "sku": "WP8069P",
+      "name": "Metallics Set",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP8069P.json"
+    },
+    {
+      "sku": "WP3209P",
+      "name": "Military Shade",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3209P.json"
+    },
+    {
+      "sku": "WP3190P",
+      "name": "Mithril",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3190P.json"
+    },
+    {
+      "sku": "WP3159P",
+      "name": "Mocca Skin",
+      "range": "Warpaints Fanatic",
+      "hex": "#896a59",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3159P.json"
+    },
+    {
+      "sku": "WP3140P",
+      "name": "Moldy Wine",
+      "range": "Warpaints Fanatic",
+      "hex": "#81344d",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3140P.json"
+    },
+    {
+      "sku": "WP3097P",
+      "name": "Molten Lava",
+      "range": "Warpaints Fanatic",
+      "hex": "#ea4226",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3097P.json"
+    },
+    {
+      "sku": "WP3145P",
+      "name": "Moonstone Skin",
+      "range": "Warpaints Fanatic",
+      "hex": "#c87a70",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3145P.json"
+    },
+    {
+      "sku": "WP3066P",
+      "name": "Mossy Green",
+      "range": "Warpaints Fanatic",
+      "hex": "#b7dcbd",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3066P.json"
+    },
+    {
+      "sku": "WP3139P",
+      "name": "Mulled Berry",
+      "range": "Warpaints Fanatic",
+      "hex": "#663746",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3139P.json"
+    },
+    {
+      "sku": "WP3071P",
+      "name": "Necrotic Flesh",
+      "range": "Warpaints Fanatic",
+      "hex": "#a0ab82",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3071P.json"
+    },
+    {
+      "sku": "WP3041P",
+      "name": "Neptune Glow",
+      "range": "Warpaints Fanatic",
+      "hex": "#80cbd0",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3041P.json"
+    },
+    {
+      "sku": "WP3013P",
+      "name": "Night Sky",
+      "range": "Warpaints Fanatic",
+      "hex": "#384758",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3013P.json"
+    },
+    {
+      "sku": "WP3109P",
+      "name": "Oak Brown",
+      "range": "Warpaints Fanatic",
+      "hex": "#3b2c28",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3109P.json"
+    },
+    {
+      "sku": "WP3157P",
+      "name": "Obsidian Skin",
+      "range": "Warpaints Fanatic",
+      "hex": "#4b4344",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3157P.json"
+    },
+    {
+      "sku": "WP3169P",
+      "name": "Oil Stains",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3169P.json"
+    },
+    {
+      "sku": "WP3070P",
+      "name": "Olive Drab",
+      "range": "Warpaints Fanatic",
+      "hex": "#728451",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3070P.json"
+    },
+    {
+      "sku": "WP3158P",
+      "name": "Onyx Skin",
+      "range": "Warpaints Fanatic",
+      "hex": "#6b4f47",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3158P.json"
+    },
+    {
+      "sku": "WP3170P",
+      "name": "Oozing Vomit",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3170P.json"
+    },
+    {
+      "sku": "WP3149P",
+      "name": "Opal Skin",
+      "range": "Warpaints Fanatic",
+      "hex": "#fbd5c6",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3149P.json"
+    },
+    {
+      "sku": "WP3207P",
+      "name": "Orange Tone",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3207P.json"
+    },
+    {
+      "sku": "WP3090P",
+      "name": "Pale Sand",
+      "range": "Warpaints Fanatic",
+      "hex": "#f1ecd7",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3090P.json"
+    },
+    {
+      "sku": "WP3076P",
+      "name": "Paratrooper Tan",
+      "range": "Warpaints Fanatic",
+      "hex": "#9e7b6c",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3076P.json"
+    },
+    {
+      "sku": "WP3063P",
+      "name": "Patagon Pine",
+      "range": "Warpaints Fanatic",
+      "hex": "#63927d",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3063P.json"
+    },
+    {
+      "sku": "WP3150P",
+      "name": "Pearl Skin",
+      "range": "Warpaints Fanatic",
+      "hex": "#fce6dc",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3150P.json"
+    },
+    {
+      "sku": "WP3034P",
+      "name": "Phalanx Blue",
+      "range": "Warpaints Fanatic",
+      "hex": "#0085ac",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3034P.json"
+    },
+    {
+      "sku": "WP3045P",
+      "name": "Pharaoh Guard",
+      "range": "Warpaints Fanatic",
+      "hex": "#00755c",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3045P.json"
+    },
+    {
+      "sku": "WP3125P",
+      "name": "Pink Potion",
+      "range": "Warpaints Fanatic",
+      "hex": "#f6bcd5",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3125P.json"
+    },
+    {
+      "sku": "WP3123P",
+      "name": "Pixie Pink",
+      "range": "Warpaints Fanatic",
+      "hex": "#d96aa4",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3123P.json"
+    },
+    {
+      "sku": "WP3176P",
+      "name": "Plasma Coil Glow",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3176P.json"
+    },
+    {
+      "sku": "WP3192P",
+      "name": "Plate Mail Metal",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3192P.json"
+    },
+    {
+      "sku": "WP3180P",
+      "name": "Power Node Glow",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3180P.json"
+    },
+    {
+      "sku": "WP3080P",
+      "name": "Prairie Ochre",
+      "range": "Warpaints Fanatic",
+      "hex": "#6e683e",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3080P.json"
+    },
+    {
+      "sku": "WP3118P",
+      "name": "Pure Red",
+      "range": "Warpaints Fanatic",
+      "hex": "#b90118",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3118P.json"
+    },
+    {
+      "sku": "WP3212P",
+      "name": "Purple Tone",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3212P.json"
+    },
+    {
+      "sku": "WP3162P",
+      "name": "Quartz Skin",
+      "range": "Warpaints Fanatic",
+      "hex": "#f1d3b4",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3162P.json"
+    },
+    {
+      "sku": "WP3179P",
+      "name": "Radiation Glow",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3179P.json"
+    },
+    {
+      "sku": "WP3120P",
+      "name": "Raging Rose",
+      "range": "Warpaints Fanatic",
+      "hex": "#e55c5a",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3120P.json"
+    },
+    {
+      "sku": "WP3108P",
+      "name": "Raging Rouge",
+      "range": "Warpaints Fanatic",
+      "hex": "#f18d7e",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3108P.json"
+    },
+    {
+      "sku": "WP3057P",
+      "name": "Rainforest",
+      "range": "Warpaints Fanatic",
+      "hex": "#8abd0d",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3057P.json"
+    },
+    {
+      "sku": "WP3182P",
+      "name": "Red Copper",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3182P.json"
+    },
+    {
+      "sku": "WP3206P",
+      "name": "Red Tone",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3206P.json"
+    },
+    {
+      "sku": "WP3026P",
+      "name": "Regal Blue",
+      "range": "Warpaints Fanatic",
+      "hex": "#004984",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3026P.json"
+    },
+    {
+      "sku": "WP3103P",
+      "name": "Resplendent Red",
+      "range": "Warpaints Fanatic",
+      "hex": "#992425",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3103P.json"
+    },
+    {
+      "sku": "WP3181P",
+      "name": "Rough Iron",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3181P.json"
+    },
+    {
+      "sku": "WP3027P",
+      "name": "Royal Blue",
+      "range": "Warpaints Fanatic",
+      "hex": "#0057a4",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3027P.json"
+    },
+    {
+      "sku": "WP3148P",
+      "name": "Ruby Skin",
+      "range": "Warpaints Fanatic",
+      "hex": "#f7bca7",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3148P.json"
+    },
+    {
+      "sku": "WP3113P",
+      "name": "Ruddy Umber",
+      "range": "Warpaints Fanatic",
+      "hex": "#9b5b4c",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3113P.json"
+    },
+    {
+      "sku": "WP3017P",
+      "name": "Runic Cobalt",
+      "range": "Warpaints Fanatic",
+      "hex": "#7a97b3",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3017P.json"
+    },
+    {
+      "sku": "WP3204P",
+      "name": "Rust Tone",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3204P.json"
+    },
+    {
+      "sku": "WP3106P",
+      "name": "Sacred Scarlet",
+      "range": "Warpaints Fanatic",
+      "hex": "#ec563e",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3106P.json"
+    },
+    {
+      "sku": "WP3043P",
+      "name": "Scarab Green",
+      "range": "Warpaints Fanatic",
+      "hex": "#1e3c41",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3043P.json"
+    },
+    {
+      "sku": "WP3203P",
+      "name": "Sepia Tone",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3203P.json"
+    },
+    {
+      "sku": "WP3035P",
+      "name": "Shieldwall Blue",
+      "range": "Warpaints Fanatic",
+      "hex": "#009ec7",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3035P.json"
+    },
+    {
+      "sku": "WP3191P",
+      "name": "Shining Silver",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3191P.json"
+    },
+    {
+      "sku": "WP3087P",
+      "name": "Skeleton Bone",
+      "range": "Warpaints Fanatic",
+      "hex": "#c6ba98",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3087P.json"
+    },
+    {
+      "sku": "WP3201P",
+      "name": "Soft Tone",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3201P.json"
+    },
+    {
+      "sku": "WP3095P",
+      "name": "Space Dust",
+      "range": "Warpaints Fanatic",
+      "hex": "#ffe380",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3095P.json"
+    },
+    {
+      "sku": "WP3136P",
+      "name": "Spellbound Fuchsia",
+      "range": "Warpaints Fanatic",
+      "hex": "#af4491",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3136P.json"
+    },
+    {
+      "sku": "WP8066P",
+      "name": "Starter Set",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP8066P.json"
+    },
+    {
+      "sku": "WP3015P",
+      "name": "Stratos Blue",
+      "range": "Warpaints Fanatic",
+      "hex": "#31628d",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3015P.json"
+    },
+    {
+      "sku": "WP3214P",
+      "name": "Strong Skin Shade",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3214P.json"
+    },
+    {
+      "sku": "WP3187P",
+      "name": "Tainted Gold",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3187P.json"
+    },
+    {
+      "sku": "WP3046P",
+      "name": "Talisman Teal",
+      "range": "Warpaints Fanatic",
+      "hex": "#00a385",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3046P.json"
+    },
+    {
+      "sku": "WP3044P",
+      "name": "Temple Gate Teal",
+      "range": "Warpaints Fanatic",
+      "hex": "#005d4f",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3044P.json"
+    },
+    {
+      "sku": "WP3127P",
+      "name": "Terrestrial Titan",
+      "range": "Warpaints Fanatic",
+      "hex": "#363146",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3127P.json"
+    },
+    {
+      "sku": "WP3014P",
+      "name": "Thunderous Blue",
+      "range": "Warpaints Fanatic",
+      "hex": "#355477",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3014P.json"
+    },
+    {
+      "sku": "WP3033P",
+      "name": "Tidal Blue",
+      "range": "Warpaints Fanatic",
+      "hex": "#006993",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3033P.json"
+    },
+    {
+      "sku": "WP3152P",
+      "name": "Tiger's Eye Skin",
+      "range": "Warpaints Fanatic",
+      "hex": "#944d4e",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3152P.json"
+    },
+    {
+      "sku": "WP3086P",
+      "name": "Tomb King Tan",
+      "range": "Warpaints Fanatic",
+      "hex": "#ab9b7d",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3086P.json"
+    },
+    {
+      "sku": "WP3153P",
+      "name": "Topaz Skin",
+      "range": "Warpaints Fanatic",
+      "hex": "#b5564c",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3153P.json"
+    },
+    {
+      "sku": "WP3155P",
+      "name": "Tourmaline Skin",
+      "range": "Warpaints Fanatic",
+      "hex": "#e29c8b",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3155P.json"
+    },
+    {
+      "sku": "WP3110P",
+      "name": "Tree Ancient",
+      "range": "Warpaints Fanatic",
+      "hex": "#513930",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3110P.json"
+    },
+    {
+      "sku": "WP3019P",
+      "name": "Triumphant Navy",
+      "range": "Warpaints Fanatic",
+      "hex": "#1b2b51",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3019P.json"
+    },
+    {
+      "sku": "WP3165P",
+      "name": "True Blood",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3165P.json"
+    },
+    {
+      "sku": "WP3186P",
+      "name": "True Brass",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3186P.json"
+    },
+    {
+      "sku": "WP3184P",
+      "name": "True Copper",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3184P.json"
+    },
+    {
+      "sku": "WP3079P",
+      "name": "Tundra Taupe",
+      "range": "Warpaints Fanatic",
+      "hex": "#52533b",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3079P.json"
+    },
+    {
+      "sku": "WP3039P",
+      "name": "Turquoise Siren",
+      "range": "Warpaints Fanatic",
+      "hex": "#28adb4",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3039P.json"
+    },
+    {
+      "sku": "WP3021P",
+      "name": "Ultramarine Blue",
+      "range": "Warpaints Fanatic",
+      "hex": "#254486",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3021P.json"
+    },
+    {
+      "sku": "WP3003P",
+      "name": "Uniform Grey",
+      "range": "Warpaints Fanatic",
+      "hex": "#727880",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3003P.json"
+    },
+    {
+      "sku": "WP3078P",
+      "name": "Urban Buff",
+      "range": "Warpaints Fanatic",
+      "hex": "#ddbbaa",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3078P.json"
+    },
+    {
+      "sku": "WP3168P",
+      "name": "Verdigris",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3168P.json"
+    },
+    {
+      "sku": "WP3107P",
+      "name": "Violent Vermilion",
+      "range": "Warpaints Fanatic",
+      "hex": "#ef7259",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3107P.json"
+    },
+    {
+      "sku": "WP3131P",
+      "name": "Violet Coven",
+      "range": "Warpaints Fanatic",
+      "hex": "#b19cc7",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3131P.json"
+    },
+    {
+      "sku": "WP3059P",
+      "name": "Vivid Volt",
+      "range": "Warpaints Fanatic",
+      "hex": "#d1da38",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3059P.json"
+    },
+    {
+      "sku": "WP8079P",
+      "name": "Vol. 1",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP8079P.json"
+    },
+    {
+      "sku": "WP8080P",
+      "name": "Vol. 2",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP8080P.json"
+    },
+    {
+      "sku": "WP3135P",
+      "name": "Warlock Magenta",
+      "range": "Warpaints Fanatic",
+      "hex": "#843e90",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3135P.json"
+    },
+    {
+      "sku": "WP8071P",
+      "name": "Warpaints Fanatic Most Wanted Set",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP8071P.json"
+    },
+    {
+      "sku": "WP3172P",
+      "name": "Warpaints Retarder",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3172P.json"
+    },
+    {
+      "sku": "WP3171P",
+      "name": "Warpaints Stabilizer",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3171P.json"
+    },
+    {
+      "sku": "WP3094P",
+      "name": "Warped Yellow",
+      "range": "Warpaints Fanatic",
+      "hex": "#ffd434",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3094P.json"
+    },
+    {
+      "sku": "WP3216P",
+      "name": "Wash Medium",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3216P.json"
+    },
+    {
+      "sku": "WP8068P",
+      "name": "Washes Paint Set",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP8068P.json"
+    },
+    {
+      "sku": "WP3082P",
+      "name": "Wasteland Clay",
+      "range": "Warpaints Fanatic",
+      "hex": "#a98b4d",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3082P.json"
+    },
+    {
+      "sku": "WP3183P",
+      "name": "Weapon Bronze",
+      "range": "Warpaints Fanatic",
+      "hex": null,
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3183P.json"
+    },
+    {
+      "sku": "WP3124P",
+      "name": "Weird Elixir",
+      "range": "Warpaints Fanatic",
+      "hex": "#e294bd",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3124P.json"
+    },
+    {
+      "sku": "WP3121P",
+      "name": "Wicked Pink",
+      "range": "Warpaints Fanatic",
+      "hex": "#cd0078",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3121P.json"
+    },
+    {
+      "sku": "WP3053P",
+      "name": "Wild Green",
+      "range": "Warpaints Fanatic",
+      "hex": "#3bab40",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3053P.json"
+    },
+    {
+      "sku": "WP3144P",
+      "name": "Wilted Rose",
+      "range": "Warpaints Fanatic",
+      "hex": "#eec8d9",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3144P.json"
+    },
+    {
+      "sku": "WP3016P",
+      "name": "Wolf Grey",
+      "range": "Warpaints Fanatic",
+      "hex": "#577ca4",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3016P.json"
+    },
+    {
+      "sku": "WP3067P",
+      "name": "Woodland Camo",
+      "range": "Warpaints Fanatic",
+      "hex": "#3e4b34",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3067P.json"
+    },
+    {
+      "sku": "WP3010P",
+      "name": "Worn Stone",
+      "range": "Warpaints Fanatic",
+      "hex": "#cac7b7",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3010P.json"
+    },
+    {
+      "sku": "WP3116P",
+      "name": "Wyvern Fury",
+      "range": "Warpaints Fanatic",
+      "hex": "#9c2d3c",
+      "url": "https://Gagz9k.github.io/plasticforge-paint-api/api/paints/WP3116P.json"
+    }
+  ]
+}

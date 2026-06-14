@@ -1,0 +1,42 @@
+{
+  "id": 74,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Deep Azure",
+  "sku": "WP3037P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#006978",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3037P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3037P_0.jpg?v=1750957902"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-deep-azure-wp3037p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Ahriman Blue",
+      "code": null,
+      "hex": "#00708a",
+      "delta": 5.01
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Turquoise",
+      "code": "72.024",
+      "hex": "#006160",
+      "delta": 7.82
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Blue Green",
+      "code": "70.808",
+      "hex": "#007988",
+      "delta": 5.66
+    }
+  ]
+}

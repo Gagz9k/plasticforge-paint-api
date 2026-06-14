@@ -1,0 +1,42 @@
+{
+  "id": 21,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Brigade Grey",
+  "sku": "WP3006P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#d7d8d9",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3006P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3006P_0.jpg?v=1750957902"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-brigade-grey-wp3006p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Wrack White",
+      "code": null,
+      "hex": "#d3d0cf",
+      "delta": 2.68
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Wolf Grey",
+      "code": "72.047",
+      "hex": "#c3d1d1",
+      "delta": 6.35
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "White Grey",
+      "code": "70.993",
+      "hex": "#e3e2e0",
+      "delta": 2.86
+    }
+  ]
+}

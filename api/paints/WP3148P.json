@@ -1,0 +1,42 @@
+{
+  "id": 42,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Ruby Skin",
+  "sku": "WP3148P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#f7bca7",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3148P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3148P_0.jpg?v=1750957906"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-ruby-skin-wp3148p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Kislev Flesh",
+      "code": null,
+      "hex": "#d1a570",
+      "delta": 14.6
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Skin Tone",
+      "code": "72.099",
+      "hex": "#e3ac85",
+      "delta": 8.18
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Basic Skin Tone",
+      "code": "70.815",
+      "hex": "#e9ac8d",
+      "delta": 5.39
+    }
+  ]
+}

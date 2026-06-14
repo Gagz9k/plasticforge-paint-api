@@ -1,0 +1,42 @@
+{
+  "id": 151,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Mulled Berry",
+  "sku": "WP3139P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#663746",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3139P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3139P_0.jpg?v=1750957906"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-mulled-berry-wp3139p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Gal Vorbak Red",
+      "code": null,
+      "hex": "#4b213c",
+      "delta": 8.71
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Deep Magenta",
+      "code": "72.113",
+      "hex": "#622640",
+      "delta": 5.16
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Violet Red",
+      "code": "70.812",
+      "hex": "#63353f",
+      "delta": 2.19
+    }
+  ]
+}

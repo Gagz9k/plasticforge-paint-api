@@ -1,0 +1,42 @@
+{
+  "id": 190,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Prairie Ochre",
+  "sku": "WP3080P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#6e683e",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3080P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3080P_0.jpg?v=1750957904"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-prairie-ochre-wp3080p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Death Guard Green",
+      "code": null,
+      "hex": "#6d774d",
+      "delta": 7.69
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Dirty Grey",
+      "code": "72.145",
+      "hex": "#675f30",
+      "delta": 3.63
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Green Yellow",
+      "code": "70.881",
+      "hex": "#6e653c",
+      "delta": 1.6
+    }
+  ]
+}

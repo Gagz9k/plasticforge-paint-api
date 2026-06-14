@@ -1,0 +1,42 @@
+{
+  "id": 182,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Diviner Light",
+  "sku": "WP3138P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#d8a2c7",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3138P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3138P_0.jpg?v=1750957905"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-diviner-light-wp3138p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Lucius Lilac",
+      "code": null,
+      "hex": "#b598c9",
+      "delta": 8.91
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Lustful Purple",
+      "code": "72.114",
+      "hex": "#b78bbc",
+      "delta": 8.64
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Light Pink",
+      "code": "70.748",
+      "hex": "#e18da4",
+      "delta": 9.41
+    }
+  ]
+}

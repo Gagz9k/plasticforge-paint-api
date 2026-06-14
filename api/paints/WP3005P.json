@@ -1,0 +1,42 @@
+{
+  "id": 61,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Company Grey",
+  "sku": "WP3005P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#c5c6c8",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3005P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3005P_0.jpg?v=1750957902"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-company-grey-wp3005p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Wrack White",
+      "code": null,
+      "hex": "#d3d0cf",
+      "delta": 3.45
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Wolf Grey",
+      "code": "72.047",
+      "hex": "#c3d1d1",
+      "delta": 6.46
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Silver Grey",
+      "code": "70.883",
+      "hex": "#d8cdc7",
+      "delta": 6.52
+    }
+  ]
+}

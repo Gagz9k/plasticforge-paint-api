@@ -1,0 +1,42 @@
+{
+  "id": 13,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Leather Brown",
+  "sku": "WP3075P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#694333",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3075P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3075P_0.jpg?v=1750957904"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-leather-brown-wp3075p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Bugman's Glow",
+      "code": null,
+      "hex": "#804c43",
+      "delta": 7.05
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Dark Fleshtone",
+      "code": "72.044",
+      "hex": "#5f3527",
+      "delta": 4.55
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Chestnut Brown",
+      "code": "70.746",
+      "hex": "#603f36",
+      "delta": 3.68
+    }
+  ]
+}

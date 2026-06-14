@@ -1,0 +1,42 @@
+{
+  "id": 212,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Topaz Skin",
+  "sku": "WP3153P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#b5564c",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3153P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3153P_0.jpg?v=1750957906"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-topaz-skin-wp3153p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Ratskin Flesh",
+      "code": null,
+      "hex": "#a86648",
+      "delta": 9.24
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Athena Skin",
+      "code": "72.107",
+      "hex": "#c85c52",
+      "delta": 4.5
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Faded Red",
+      "code": "70.747",
+      "hex": "#ba584f",
+      "delta": 1.31
+    }
+  ]
+}

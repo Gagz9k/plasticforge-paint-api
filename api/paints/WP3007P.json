@@ -1,0 +1,42 @@
+{
+  "id": 110,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Grey Castle",
+  "sku": "WP3007P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#9a9a8f",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3007P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3007P_0.jpg?v=1750957902"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-grey-castle-wp3007p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Rakarth Flesh",
+      "code": null,
+      "hex": "#9c998d",
+      "delta": 1.54
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Stonewall Grey",
+      "code": "72.049",
+      "hex": "#9c9384",
+      "delta": 4.94
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Deck Tan",
+      "code": "70.986",
+      "hex": "#aba390",
+      "delta": 5.54
+    }
+  ]
+}

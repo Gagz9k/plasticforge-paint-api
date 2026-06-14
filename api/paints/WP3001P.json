@@ -1,0 +1,42 @@
+{
+  "id": 2,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Matt Black",
+  "sku": "WP3001P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#000000",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3001P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3001P_0.jpg?v=1750957900"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-matt-black-wp3001p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Abaddon Black",
+      "code": null,
+      "hex": "#000000",
+      "delta": 0.0
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Black",
+      "code": "72.051",
+      "hex": "#000000",
+      "delta": 0.0
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Black",
+      "code": "70.950",
+      "hex": "#231d1d",
+      "delta": 8.01
+    }
+  ]
+}

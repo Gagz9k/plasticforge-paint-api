@@ -1,0 +1,42 @@
+{
+  "id": 82,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Army Green",
+  "sku": "WP3068P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#4d5f37",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3068P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3068P_0.jpg?v=1750957904"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-army-green-wp3068p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Deathworld Forest",
+      "code": null,
+      "hex": "#556229",
+      "delta": 5.02
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Goblin Green",
+      "code": "72.030",
+      "hex": "#576033",
+      "delta": 3.65
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Olive Green",
+      "code": "70.967",
+      "hex": "#516238",
+      "delta": 1.29
+    }
+  ]
+}

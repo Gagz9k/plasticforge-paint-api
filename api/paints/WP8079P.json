@@ -1,0 +1,20 @@
+{
+  "id": 50,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "John Blanche Masterclass",
+  "name": "Vol. 1",
+  "sku": "WP8079P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "53.99",
+  "currency": "USD",
+  "available": true,
+  "hex": null,
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP8079P.png",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP8079P_0_83acdcc5-829d-49ad-b41d-806e0e691e8b.png?v=1767954817"
+  },
+  "product_url": "https://thearmypainter.com/products/masterclass-john-blanche-volume-1-paint-set-wp8079p",
+  "equivalents": []
+}

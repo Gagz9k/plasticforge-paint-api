@@ -1,0 +1,42 @@
+{
+  "id": 113,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Necrotic Flesh",
+  "sku": "WP3071P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#a0ab82",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3071P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3071P_0.jpg?v=1750957904"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-necrotic-flesh-wp3071p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Ionrach Skin",
+      "code": null,
+      "hex": "#97a384",
+      "delta": 3.69
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Ghost Green",
+      "code": "72.121",
+      "hex": "#83c192",
+      "delta": 11.62
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Pastel Green",
+      "code": "70.885",
+      "hex": "#939870",
+      "delta": 5.87
+    }
+  ]
+}

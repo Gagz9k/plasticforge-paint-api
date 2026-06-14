@@ -1,0 +1,42 @@
+{
+  "id": 189,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Stratos Blue",
+  "sku": "WP3015P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#31628d",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3015P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3015P_0.jpg?v=1750957902"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-stratos-blue-wp3015p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Caledor Sky",
+      "code": null,
+      "hex": "#366699",
+      "delta": 2.35
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Magic Blue",
+      "code": "72.021",
+      "hex": "#006aa8",
+      "delta": 4.67
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Andrea Blue",
+      "code": "70.841",
+      "hex": "#0270af",
+      "delta": 6.43
+    }
+  ]
+}

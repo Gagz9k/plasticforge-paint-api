@@ -1,0 +1,42 @@
+{
+  "id": 204,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Mossy Green",
+  "sku": "WP3066P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#b7dcbd",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3066P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3066P_0.jpg?v=1750957904"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-mossy-green-wp3066p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Longbeard Grey",
+      "code": null,
+      "hex": "#dbdcc6",
+      "delta": 11.83
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Verdigris",
+      "code": "72.096",
+      "hex": "#86c7a9",
+      "delta": 8.49
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Pale Grey Blue",
+      "code": "70.907",
+      "hex": "#a7b6b3",
+      "delta": 14.59
+    }
+  ]
+}

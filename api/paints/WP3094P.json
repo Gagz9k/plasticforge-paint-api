@@ -1,0 +1,42 @@
+{
+  "id": 53,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Warped Yellow",
+  "sku": "WP3094P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#ffd434",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3094P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3094P_0.jpg?v=1750957905"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-warped-yellow-wp3094p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Yriel Yellow",
+      "code": null,
+      "hex": "#ffd900",
+      "delta": 2.86
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Toxic yellow",
+      "code": "72.109",
+      "hex": "#e8d457",
+      "delta": 6.47
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Light Yellow",
+      "code": "70.949",
+      "hex": "#f8d346",
+      "delta": 2.0
+    }
+  ]
+}

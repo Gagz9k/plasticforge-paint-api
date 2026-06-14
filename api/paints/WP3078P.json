@@ -1,0 +1,42 @@
+{
+  "id": 162,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Urban Buff",
+  "sku": "WP3078P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#ddbbaa",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3078P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3078P_0.jpg?v=1750957904"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-urban-buff-wp3078p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Terminatus Stone",
+      "code": null,
+      "hex": "#c8b79d",
+      "delta": 9.57
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Skin Tone",
+      "code": "72.099",
+      "hex": "#e3ac85",
+      "delta": 8.34
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Cream White",
+      "code": "70.766",
+      "hex": "#e3d1c3",
+      "delta": 7.39
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": 125,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Command Khaki",
+  "sku": "WP3077P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#b99788",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3077P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3077P_0.jpg?v=1750957904"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-command-khaki-wp3077p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Kislev Flesh",
+      "code": null,
+      "hex": "#d1a570",
+      "delta": 12.69
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Warm Grey",
+      "code": "72.148",
+      "hex": "#b29e9d",
+      "delta": 7.29
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Pale Brown",
+      "code": "70.825",
+      "hex": "#9f8375",
+      "delta": 7.29
+    }
+  ]
+}

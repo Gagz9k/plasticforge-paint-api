@@ -1,0 +1,42 @@
+{
+  "id": 105,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Guardian Green",
+  "sku": "WP3050P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#206043",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3050P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3050P_0.jpg?v=1750957903"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-guardian-green-wp3050p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Castellan Green",
+      "code": null,
+      "hex": "#264715",
+      "delta": 11.91
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Jade Green",
+      "code": "72.026",
+      "hex": "#007155",
+      "delta": 6.3
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Park Green Flat",
+      "code": "70.969",
+      "hex": "#1f634a",
+      "delta": 1.89
+    }
+  ]
+}

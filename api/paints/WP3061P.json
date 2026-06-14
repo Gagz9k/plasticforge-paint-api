@@ -1,0 +1,42 @@
+{
+  "id": 214,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Evergreen Fog",
+  "sku": "WP3061P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#3c655d",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3061P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3061P_0.jpg?v=1750957903"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-evergreen-fog-wp3061p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Dawnstone",
+      "code": null,
+      "hex": "#697068",
+      "delta": 12.82
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Turquoise",
+      "code": "72.024",
+      "hex": "#006160",
+      "delta": 6.6
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Pacific Green",
+      "code": "70.757",
+      "hex": "#586f65",
+      "delta": 6.8
+    }
+  ]
+}

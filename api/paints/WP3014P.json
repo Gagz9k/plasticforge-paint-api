@@ -1,0 +1,42 @@
+{
+  "id": 184,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Thunderous Blue",
+  "sku": "WP3014P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#355477",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3014P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3014P_0.jpg?v=1750957902"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-thunderous-blue-wp3014p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Alaitoc Blue",
+      "code": null,
+      "hex": "#2f4f85",
+      "delta": 3.66
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Elfic Blue",
+      "code": "72.117",
+      "hex": "#50617d",
+      "delta": 6.31
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Royal Blue",
+      "code": "70.809",
+      "hex": "#1a427d",
+      "delta": 6.57
+    }
+  ]
+}

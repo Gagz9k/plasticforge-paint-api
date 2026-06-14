@@ -1,0 +1,42 @@
+{
+  "id": 117,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Raging Rose",
+  "sku": "WP3120P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#e55c5a",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3120P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3120P_0.jpg?v=1750957905"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-raging-rose-wp3120p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Jokaero Orange",
+      "code": null,
+      "hex": "#ed3814",
+      "delta": 12.14
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Athena Skin",
+      "code": "72.107",
+      "hex": "#c85c52",
+      "delta": 5.77
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "German Orange",
+      "code": "70.805",
+      "hex": "#ba6254",
+      "delta": 8.58
+    }
+  ]
+}

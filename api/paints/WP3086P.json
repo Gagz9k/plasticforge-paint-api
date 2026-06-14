@@ -1,0 +1,42 @@
+{
+  "id": 78,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Tomb King Tan",
+  "sku": "WP3086P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#ab9b7d",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3086P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3086P_0.jpg?v=1750957904"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-tomb-king-tan-wp3086p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Ushabti Bone",
+      "code": null,
+      "hex": "#aba173",
+      "delta": 5.97
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Bone White",
+      "code": "72.034",
+      "hex": "#bea374",
+      "delta": 6.03
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Desert Tan",
+      "code": "70.765",
+      "hex": "#b5a188",
+      "delta": 3.83
+    }
+  ]
+}

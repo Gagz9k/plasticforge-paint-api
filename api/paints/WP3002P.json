@@ -1,0 +1,42 @@
+{
+  "id": 25,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Deep Grey",
+  "sku": "WP3002P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#535663",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3002P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3002P_0.jpg?v=1750957902"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-deep-grey-wp3002p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "The Fang",
+      "code": null,
+      "hex": "#405b71",
+      "delta": 8.88
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Sombre Grey",
+      "code": "72.048",
+      "hex": "#535d69",
+      "delta": 4.39
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Basalt Grey",
+      "code": "70.869",
+      "hex": "#5c5a5d",
+      "delta": 5.63
+    }
+  ]
+}

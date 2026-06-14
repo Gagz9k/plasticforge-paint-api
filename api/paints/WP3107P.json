@@ -1,0 +1,42 @@
+{
+  "id": 201,
+  "brand": "The Army Painter",
+  "range": "Warpaints Fanatic",
+  "series": "Warpaints Fanatic",
+  "name": "Violent Vermilion",
+  "sku": "WP3107P",
+  "barcode": null,
+  "size_ml": 18.0,
+  "price": "4.85",
+  "currency": "USD",
+  "available": true,
+  "hex": "#ef7259",
+  "image": {
+    "url": "https://Gagz9k.github.io/plasticforge-paint-api/images/WP3107P.jpg",
+    "source_url": "https://cdn.shopify.com/s/files/1/0781/9850/5747/files/WP3107P_0.jpg?v=1750957905"
+  },
+  "product_url": "https://thearmypainter.com/products/warpaints-fanatic-warpaints-fanatic-violent-vermilion-wp3107p",
+  "equivalents": [
+    {
+      "brand": "Citadel",
+      "name": "Ryza Rust",
+      "code": null,
+      "hex": "#f16c23",
+      "delta": 10.66
+    },
+    {
+      "brand": "Vallejo Game Color",
+      "name": "Rosy Flesh",
+      "code": "72.100",
+      "hex": "#e58a6b",
+      "delta": 6.56
+    },
+    {
+      "brand": "Vallejo Model Color",
+      "name": "Salmon Rose",
+      "code": "70.835",
+      "hex": "#e28f7d",
+      "delta": 7.98
+    }
+  ]
+}
